@@ -3,18 +3,18 @@
 First Move turns every study session into a chess game against the clock.
 Finish the session and you win rating points; get distracted and the clock stops.
 
-![The welcome screen](welcome.png)
+![The Play page](play.png)
 
 ## Download
 
-**[Download FirstMove-Setup-1.0.exe](https://github.com/eugenecustodio/first-move-windows/releases/latest/download/FirstMove-Setup-1.0.exe)** (82 MB)
+**[Download FirstMove-Setup.exe](https://github.com/eugenecustodio/first-move-windows/releases/latest/download/FirstMove-Setup.exe)** (82 MB)
 
 You need Windows 10 or Windows 11 (64-bit) and about 400 MB of free disk space.
 Everything the app needs is inside the installer. Nothing else has to be downloaded or set up.
 
 ## How to install
 
-1. Double-click `FirstMove-Setup-1.0.exe`.
+1. Double-click `FirstMove-Setup.exe`.
 2. Windows shows a blue box that says **"Windows protected your PC"**. This appears for every
    program from a small maker that has not bought a certificate from Microsoft. It does not mean
    something was found. Click **More info**, then **Run anyway**.
@@ -24,6 +24,10 @@ Afterwards First Move is in the Start menu and on the Desktop.
 The first start takes longer than later ones (up to half a minute on a slow computer).
 
 ![A game in progress](game.png)
+
+## Already have it?
+
+Download the new installer and run it over the old one. Your progress is kept.
 
 ## Good to know
 
