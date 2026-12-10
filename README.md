@@ -7,7 +7,7 @@ Finish the session and you win rating points; get distracted and the clock stops
 
 ## Download
 
-**[Download FirstMove-Setup.exe](https://github.com/eugenecustodio/first-move-windows/releases/latest/download/FirstMove-Setup.exe)** (82 MB, version 1.2)
+**[Download FirstMove-Setup.exe](https://github.com/eugenecustodio/first-move-windows/releases/latest/download/FirstMove-Setup.exe)** (82 MB, version 1.3)
 
 You need Windows 10 or Windows 11 (64-bit) and about 400 MB of free disk space.
 Everything the app needs is inside the installer. Nothing else has to be downloaded or set up.
@@ -25,7 +25,13 @@ The first start takes longer than later ones (up to half a minute on a slow comp
 
 ![A game in progress](game.png)
 
-## Why climb: what titles give (new in 1.2)
+## Your own session lengths (new in 1.3)
+
+The Play page shows the lengths you choose, in minutes: for example 25, 15 and 50. "Edit sessions"
+lets you set up to four, and the first is your default. Every session you finish counts as a round
+and offers a break.
+
+## Why climb: what titles give
 
 Every title you reach is yours for life, and each one unlocks something:
 
