@@ -7,7 +7,7 @@ Finish the session and you win rating points; get distracted and the clock stops
 
 ## Download
 
-**[Download FirstMove-Setup.exe](https://github.com/eugenecustodio/first-move-windows/releases/latest/download/FirstMove-Setup.exe)** (82 MB)
+**[Download FirstMove-Setup.exe](https://github.com/eugenecustodio/first-move-windows/releases/latest/download/FirstMove-Setup.exe)** (82 MB, version 1.2)
 
 You need Windows 10 or Windows 11 (64-bit) and about 400 MB of free disk space.
 Everything the app needs is inside the installer. Nothing else has to be downloaded or set up.
@@ -25,9 +25,25 @@ The first start takes longer than later ones (up to half a minute on a slow comp
 
 ![A game in progress](game.png)
 
+## Why climb: what titles give (new in 1.2)
+
+Every title you reach is yours for life, and each one unlocks something:
+
+- **A new look** for the whole app: Walnut, Midnight, Burgundy and more, up to Black and gold at
+  Grandmaster. Pick it in Settings > Look.
+- **A power**: more streak freezes, a second time-out in every game, and takebacks. A takeback
+  undoes the cost of one bad game, with one click on the result screen.
+- **A star every 100 points** between titles, which pays a takeback.
+
+"Next reward" on the Play page shows what comes next and how far it is. There are nine titles,
+from Beginner to World Champion.
+
+![Three of the nine looks](looks.png)
+
 ## Already have it?
 
-Download the new installer and run it over the old one. Your progress is kept.
+Download the new installer and run it over the old one. Your progress is kept, and the rewards
+for the rating you already reached are paid out on the first start.
 
 ## Good to know
 
