@@ -7,7 +7,7 @@ Finish the session and you win rating points; get distracted and the clock stops
 
 ## Download
 
-**[Download FirstMove-Setup.exe](https://github.com/eugenecustodio/first-move-windows/releases/latest/download/FirstMove-Setup.exe)** (81 MB, version 1.5)
+**[Download FirstMove-Setup.exe](https://github.com/eugenecustodio/first-move-windows/releases/latest/download/FirstMove-Setup.exe)** (81 MB, version 1.5.1)
 
 You need Windows 10 or Windows 11 (64-bit) and about 400 MB of free disk space.
 Everything the app needs is inside the installer. Nothing else has to be downloaded or set up.
@@ -40,6 +40,11 @@ library.
   screen, Esc leaves. The buttons fade away while the mouse rests.
 
 ![Lofi mode: the rainy window](lofi.png)
+
+The scenes move all the time: rain runs down the glass, clouds drift, flames flicker, a head nods
+to the music. This is seven seconds of the rooftops:
+
+![The rooftops scene, moving](lofi.gif)
 
 ![Four more scenes: rooftops, a campfire, the seaside, a library](scenes.png)
 
