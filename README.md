@@ -7,7 +7,7 @@ Finish the session and you win rating points; get distracted and the clock stops
 
 ## Download
 
-**[Download FirstMove-Setup.exe](https://github.com/eugenecustodio/first-move-windows/releases/latest/download/FirstMove-Setup.exe)** (81 MB, version 1.6)
+**[Download FirstMove-Setup.exe](https://github.com/eugenecustodio/first-move-windows/releases/latest/download/FirstMove-Setup.exe)** (81 MB, version 1.7)
 
 You need Windows 10 or Windows 11 (64-bit) and about 400 MB of free disk space.
 Everything the app needs is inside the installer. Nothing else has to be downloaded or set up.
@@ -25,7 +25,23 @@ The first start takes longer than later ones (up to half a minute on a slow comp
 
 ![A game in progress](game.png)
 
-## Blocked websites (new in 1.6)
+## A study companion (new in 1.7)
+
+Lofi mode has a new first scene, the **Study room**, with a student in it who works when you work.
+
+- **The timer on his wall shows your time.** While your session runs he writes, types and reads at
+  his desk, with a sip or a stretch now and then.
+- **In your break he takes one too:** a coffee, a stretch, the plant, the cat, the sofa. He is back
+  on his chair, ready, before the break ends.
+- **If you take a time-out he rests with you.** If you get distracted he looks up and waits.
+- His window shows the real time of day, and a note goes up on his board for every round you finish.
+
+![The study companion at work](companion.gif)
+
+Open it with **Lofi** in the sidebar or Ctrl+L. If you already chose another scene, the arrows
+beside the scene name take you to it.
+
+## Blocked websites
 
 First Move can block websites while a session runs. You choose which.
 
@@ -47,8 +63,8 @@ offices) First Move changes nothing and says so in Settings.
 ## Lofi mode
 
 Lofi mode fills the window with a moving pixel-art scene, with your sounds playing and your clock
-on it. There are five scenes: a rainy window, rooftops at dusk, a campfire, the seaside and a
-library.
+on it. Besides the study room there are five scenes: a rainy window, rooftops at dusk, a campfire,
+the seaside and a library.
 
 - Open it with **Lofi** in the sidebar or with Ctrl+L, with or without a session.
 - During a session, the moon button at the top left of the clock screen opens it. First Move
