@@ -7,7 +7,7 @@ Finish the session and you win rating points; get distracted and the clock stops
 
 ## Download
 
-**[Download FirstMove-Setup.exe](https://github.com/eugenecustodio/first-move-windows/releases/latest/download/FirstMove-Setup.exe)** (81 MB, version 1.4)
+**[Download FirstMove-Setup.exe](https://github.com/eugenecustodio/first-move-windows/releases/latest/download/FirstMove-Setup.exe)** (81 MB, version 1.5)
 
 You need Windows 10 or Windows 11 (64-bit) and about 400 MB of free disk space.
 Everything the app needs is inside the installer. Nothing else has to be downloaded or set up.
@@ -25,7 +25,25 @@ The first start takes longer than later ones (up to half a minute on a slow comp
 
 ![A game in progress](game.png)
 
-## Calm by design (new in 1.4)
+## Lofi mode (new in 1.5)
+
+Lofi mode fills the window with a moving pixel-art scene, with your sounds playing and your clock
+on it. There are five scenes: a rainy window, rooftops at dusk, a campfire, the seaside and a
+library.
+
+- Open it with **Lofi** in the sidebar or with Ctrl+L, with or without a session.
+- During a session, the moon button at the top left of the clock screen opens it. First Move
+  remembers whether you had it on and starts your next session the same way.
+- **The speaker button at the top right** mixes the sounds. "Sounds of this scene" in it sets a
+  mix that matches the picture.
+- The arrows beside the scene name (or the Left and Right keys) change the scene. F11 is full
+  screen, Esc leaves. The buttons fade away while the mouse rests.
+
+![Lofi mode: the rainy window](lofi.png)
+
+![Four more scenes: rooftops, a campfire, the seaside, a library](scenes.png)
+
+## Calm by design
 
 The Play page shows only what starts a session: your lengths, the Play button, what the session
 is worth, and one line about today. Everything else is one click away:
