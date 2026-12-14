@@ -7,7 +7,7 @@ Finish the session and you win rating points; get distracted and the clock stops
 
 ## Download
 
-**[Download FirstMove-Setup.exe](https://github.com/eugenecustodio/first-move-windows/releases/latest/download/FirstMove-Setup.exe)** (81 MB, version 1.5.1)
+**[Download FirstMove-Setup.exe](https://github.com/eugenecustodio/first-move-windows/releases/latest/download/FirstMove-Setup.exe)** (81 MB, version 1.6)
 
 You need Windows 10 or Windows 11 (64-bit) and about 400 MB of free disk space.
 Everything the app needs is inside the installer. Nothing else has to be downloaded or set up.
@@ -25,7 +25,26 @@ The first start takes longer than later ones (up to half a minute on a slow comp
 
 ![A game in progress](game.png)
 
-## Lofi mode (new in 1.5)
+## Blocked websites (new in 1.6)
+
+First Move can block websites while a session runs. You choose which.
+
+- **Settings > Focus > Blocked websites > Add.** Pick Facebook, YouTube, TikTok and the like with
+  one click, or write any address.
+- From the moment you press Play until the session ends, those sites do not open in Chrome, Edge,
+  Firefox, Brave or Opera. They open again in the break and after the session.
+- While a session runs the list cannot be changed. To get a site back you finish or resign.
+- No administrator password is needed. First Move changes one setting of your own Windows account
+  (the automatic proxy script under Settings > Network & internet > Proxy) and puts back what was
+  there, also after a crash and when you uninstall.
+
+![The list of blocked websites in Settings](blocked.png)
+
+Good to know: it is a help for self-control, not a lock. A VPN extension in the browser gets
+around it, and so does a phone. On a computer that already uses a proxy (some schools and
+offices) First Move changes nothing and says so in Settings.
+
+## Lofi mode
 
 Lofi mode fills the window with a moving pixel-art scene, with your sounds playing and your clock
 on it. There are five scenes: a rainy window, rooftops at dusk, a campfire, the seaside and a
